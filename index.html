@@ -1,117 +1,174 @@
-<!DOCTYPE html>
-<!--[if IE 8]> 				 <html class="no-js lt-ie9" lang="en" > <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<!DOCTYPE HTML>
+<!--
+	Overflow by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
 
 <head>
-	<meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>Prof. Jessie C. Runnoe</title>
+	<title>Dr. Jessie C. Runnoe</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<!--[if lte IE 8]><script src="assets/js/ie/html5shiv.js"></script><![endif]-->
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<!--[if lte IE 8]><link rel="stylesheet" href="assets/css/ie8.css" /><![endif]-->
+	<html lang="en">
+	<link rel="stylesheet" href="assets/css/sitenav.css" />
+	<style>
+		/* Video fills the header exactly, so there is no white gap before About Me */
+		#header { margin-bottom: 0; overflow: hidden; background-color: #090D26; }
+		#header > header { position: relative; z-index: 1; }
+		#header #video-background { top: 0; height: 100%; transform: none; }
 
-  
-  <link rel="stylesheet" href="css/foundation.css">
-  
+		/* Collaborations, under the About Me text */
+		#banner .collaborations { text-align: left; margin-top: 1.5em; }
+		#banner .collaborations h3 { font-size: 0.7em; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #e59bc6; margin: 0 0 0.4em 0; }
+		#banner .collaborations ul { list-style: none; margin: 0; padding: 0; font-size: 0.85em; line-height: 1.6em; }
+		#banner .collaborations li { display: inline; }
+		#banner .collaborations li + li:before { content: '\00b7'; margin: 0 0.6em; opacity: 0.7; }
 
-  <script src="js/vendor/custom.modernizr.js"></script>
+		/* Contact */
+		#contact { background: #fff; color: #3a3939; padding: 4em 1.5em 3em 1.5em; }
+		#contact .contact-inner { max-width: 1000px; margin: 0 auto; }
+		#contact h2 { font-weight: 400; font-size: 1.5em; letter-spacing: 6px; margin: 0 0 1.25em 0; color: #3a3939; }
+		#contact .contact-grid { display: flex; flex-wrap: wrap; gap: 2.5em; }
+		#contact .contact-grid > div { flex: 1 1 200px; }
+		#contact .contact-grid > div:nth-child(2) { flex: 1.6 1 360px; }
+		#contact .contact-grid > div:nth-child(2) p { white-space: nowrap; }
+		@media screen and (max-width: 480px) { #contact .contact-grid > div:nth-child(2) p { white-space: normal; } }
+		#contact h3 { font-size: 0.75em; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #B04483; margin: 0 0 0.5em 0; }
+		#contact p { margin: 0; font-size: 0.9em; line-height: 1.6em; }
+		#contact ul { list-style: none; margin: 0; padding: 0; font-size: 0.9em; line-height: 1.8em; }
+		#contact a { color: #3a3939; border-bottom: solid 1px rgba(58, 57, 57, 0.35); text-decoration: none; }
+		#contact a:hover { color: #B04483; border-bottom-color: #B04483; }
 
+		/* Footer sits on white right after Contact */
+		#footer { margin: 0; padding: 1.5em 0 0 0; background: #fff; color: #777; border-top: solid 1px #e5e5e5; }
+		#footer:after { display: none; }
+		#footer a { color: #777; }
+		#footer .copyright { margin: 0 0 2em 0; }
+	</style>
+	<link rel="icon" href="favicon.ico" sizes="32x32" />
+	<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+	<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+	<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 </head>
-<body>
-<!-- Header and Nav -->
- 
-<div class="row">
-<div class="large-3 columns">
-</div>
-<div class="large-9 columns">
-<ul class="inline-list right">
-<li><a href="#">Home</a></li>
-<li><a href="./research.html">Research</a></li>
-<li><a href="./teaching.html">Teaching</a></li>
-<li><a href="./personal.html">Personal</a></li>
-<li><a href="./media/runnoe_cv.pdf">CV</a></li>
-<li><a href="./jobs.html">Job Opportunities</a></li>
-</ul>
-</div>
-</div>
- 
-<!-- End Header and Nav -->
- 
- 
-<!-- First Band (Image) -->
- 
-<div class="row">
-<div class="large-12 columns">
-<img src="./media/rainbow_sed.jpg">
- 
-<hr>
-</div>
-</div>
-<!-- Second Band (Image Left with Text) -->
- 
-<div class="row">
-<div class="large-4 columns">
-<img src="./media/jessierunnoe.jpg">
-</div>
-<div class="large-8 columns">
-<h4>Prof. Jessie C. Runnoe</h4>
-<div class="row">
-<div class="large-6 columns">
-<p>
-Assistant Professor<br>
-Department of Astronomy & Physics<br>
-Vanderbilt University<br>
-<br>
-Office: 17th & Horton A1116 <br>
-Email: jessie dot c dot runnoe at vanderbilt dot edu<br>
-Office Phone: N/A <br>
-Fax: (615) 343-7263
-</p>
-<p>Research interests: Quasar central engines, variability, and big-data time-domain surveys.  Supermassive black hole binaries. Low-frequency gravitational waves.</p> 
-</div>
-<div class="large-6 columns">
-<p>Welcome to my Vanderbilt homepage.  This website contains some information about my research as well as some personal details.</p>
-</div>
-</div>
-</div>
-</div>
- 
-<!-- Third Band (Image Right with Text) -->
- 
-<div class="row">
-<div class="large-8 columns">
-<!-- <h4>This is a content section.</h4> -->
- 
-<p>Written on a Mac using <a href="http://foundation.zurb.com">Foundation 4</a> and tested on Firefox, Chrome, and Safari.</p>
- 
-<!-- <p>Pork drumstick turkey fugiat. Tri-tip elit turducken pork chop in. Swine short ribs meatball irure bacon nulla pork belly cupidatat meatloaf cow. Nulla corned beef sunt ball tip, qui bresaola enim jowl. Capicola short ribs minim salami nulla nostrud pastrami.</p>
- 
-</div>
-<div class="large-4 columns">
-<img src="http://placehold.it/400x300&text=[img]">
-</div>
-</div>
---> 
- 
-<!-- Footer -->
- 
-<footer class="row">
-<div class="large-12 columns">
-<hr />
-<div class="row">
-<div class="large-3 columns">
-<p>&copy; Jessie Runnoe</p>
-</div>
-<div class="large-9 columns">
-<ul class="inline-list right">
-<li><a href="./research.html">Research</a></li>
-<li><a href="./teaching.html">Teaching</a></li>
-<li><a href="./personal.html">Personal</a></li>
-<li><a href="./media/runnoe_cv.pdf">CV</a></li>
-<li><a href="./jobs.html">Job Opportunities</a></li>
-</ul>
-</div>
-</div>
-</div>
-</footer>
 
+<body>
+	<div id="page-wrapper">
+
+		<!-- Header -->
+		<section id="header">
+			<nav id="site-nav">
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Runnoe%2C%20J%22&amp;sort=date%20desc%2C%20bibcode%20desc" target="_blank">Publications</a></li>
+					<li><a href="group.html">Group</a></li>
+					<li><a href="teaching.html">Teaching</a></li>
+					<li class="has-sub">
+						<span class="sub-toggle" tabindex="0">About Me</span>
+						<ul class="sub">
+							<li><a href="media/runnoe_cv.pdf">CV</a></li>
+							<li><a href="personal.html">Personal</a></li>
+							<li><a href="contact.html">Contact</a></li>
+						</ul>
+					</li>
+				</ul>
+			</nav>
+			<div id="video-background">
+            <video autoplay muted loop playsinline>
+                <source src="videos/SMBH_Sim_Thin04k_25percentOpticalFlow-Full.mp4" type="video/mp4">
+            </video>
+        </div>
+    
+			<header>
+				<div style="text-shadow: 0 0 10px black; text-align: left; margin-left: 0%;">
+					<h1>Dr. Jessie C. Runnoe</h1>
+					<p style="text-shadow: 0 0 10px black;">Associate Professor at Vanderbilt University <br />
+						Affiliated Faculty, Vanderbilt Data Science Institute <br />
+						Adjunct Professor of Physics at Fisk University <br />
+					</p>
+					<p></p>
+				</div>
+			</header>
+		</section>
+
+		<!-- Banner -->
+		<section id="banner">
+    			<div class="banner-content">
+				<header>
+				<p> I am an observational astrophysicist focused on understanding the central engines of quasars and using that knowledge to try to find binaries in using light, especially to  facilitate a joint multi-messenger detection with gravitational waves. I work towards achieving these goals in a field that welcomes everyone.</p>
+				<div class="collaborations">
+					<h3>Collaborations</h3>
+					<ul>
+						<li>Sloan Digital Sky Survey IV&ndash;VI</li>
+						<li>NANOGrav</li>
+						<li>LISA Consortium</li>
+						<li>Rubin Observatory AGN Science Collaboration</li>
+					</ul>
+				</div>
+				</header>
+        			<img src="images/jessierunnoe.jpg" alt="Profile photo" class="profile-photo">
+			</div>
+			<!--<p>A brand new site template designed by <a href="http://twitter.com/ajlkn">AJ</a> for <a href="http://html5up.net">HTML5 UP</a>.<br />
+				It’s fully responsive, built on <strong>skel</strong>, and of course entirely free<br />
+				under the <a href="http://html5up.net/license">Creative Commons license</a>.</p>
+				<footer>
+					<a href="#first" class="button style2 scrolly">Act on this message</a>
+				</footer> -->
+		</section>
+
+		<!-- Contact -->
+		<section id="contact">
+			<div class="contact-inner">
+				<h2>Contact</h2>
+				<div class="contact-grid">
+					<div>
+						<h3>Email</h3>
+						<p>jessie dot c dot runnoe<br>at vanderbilt dot edu</p>
+					</div>
+					<div>
+						<h3>Office</h3>
+						<p>17th &amp; Horton A1116<br>
+						Department of Physics and Astronomy<br>
+						Vanderbilt University</p>
+					</div>
+					<div>
+						<h3>Other</h3>
+						<ul>
+							<li><a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Runnoe%2C%20J%22&amp;sort=date%20desc%2C%20bibcode%20desc" target="_blank">NASA ADS</a></li>
+							<li><a href="https://scholar.google.com/citations?user=zT6mPWQAAAAJ&amp;hl=en" target="_blank">Google Scholar</a></li>
+							<li><a href="https://orcid.org/0000-0001-8557-2822" target="_blank">ORCID</a></li>
+							<li><a href="https://github.com/runnoejc" target="_blank">GitHub</a></li>
+							<li><a href="https://www.linkedin.com/in/jessie-runnoe/" target="_blank">LinkedIn</a></li>
+							<li><a href="media/runnoe_cv.pdf">CV (PDF)</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	<section id="footer">
+		<div class="copyright">
+			<ul class="menu">
+				<li>&copy; Jessie C. Runnoe (2025). All rights reserved.</li>
+				<li>Design: <a href="http://html5up.net" target="_blank">HTML5 UP</a></li>
+			</ul>
+    			<p style="margin-top: -1.5em;">Banner video: NASA's Goddard Space Flight Center/Scott Noble; simulation data, d'Ascoli et al. 2018 </p>
+		</div>
+	</section>
+
+	</div>
+	<!-- Scripts -->
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/jquery.scrolly.min.js"></script>
+	<script src="assets/js/jquery.poptrox.min.js"></script>
+	<script src="assets/js/skel.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<!--[if lte IE 8]><script src="assets/js/ie/respond.min.js"></script><![endif]-->
+	<script src="assets/js/main.js"></script>
 
 </body>
+
 </html>

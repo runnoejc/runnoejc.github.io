@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<!--[if IE 8]> 				 <html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+
+<head>
+	<meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>ASTR 8080 Bugs</title>
+
+  
+  <link rel="stylesheet" href="../../css/foundation.css">
+  
+
+  <script src="../../js/vendor/custom.modernizr.js"></script>
+
+  <link rel="stylesheet" href="../../assets/css/sitenav.css">
+	<link rel="icon" href="../../favicon.ico" sizes="32x32" />
+	<link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32" />
+	<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+	<link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+</head>
+<body class="has-site-nav">
+<!-- Header and Nav -->
+<nav id="site-nav">
+	<ul>
+		<li><a href="../../index.html">Home</a></li>
+		<li><a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Runnoe%2C%20J%22&amp;sort=date%20desc%2C%20bibcode%20desc" target="_blank">Publications</a></li>
+		<li><a href="../../group.html">Group</a></li>
+		<li><a href="../../teaching.html">Teaching</a></li>
+		<li class="has-sub">
+			<span class="sub-toggle" tabindex="0">About Me</span>
+			<ul class="sub">
+				<li><a href="../../media/runnoe_cv.pdf">CV</a></li>
+				<li><a href="../../personal.html">Personal</a></li>
+				<li><a href="../../contact.html">Contact</a></li>
+			</ul>
+		</li>
+	</ul>
+</nav>
+<!-- End Header and Nav -->
+ 
+<!-- Main Page Content and Sidebar -->
+<div class="row">
+<!-- Main Content -->
+<div class="large-9 columns" role="content">
+
+<!-- Contact Info --> 
+<article>
+<h3><a href="#">ASTR&nbsp;8080/3980: Big Data in Astronomical Surveys<br>Bugs</a></h3>
+
+<div class="row">
+<div class="large-12 columns">
+<hr/>
+
+<table COLS=1 WIDTH="100%" NOSAVE >
+<tr><td><br></td></tr>
+<tr><td>
+<b>Python</b>
+<A NAME="python">
+</td></tr>
+
+	<tr><td>        Running Python scripts in Bash may throw this error: <br><br> 
+			<i> Jess@Tissiack:week2> python script.py <br>
+			script.py: Permission denied. </i> <br>
+		        <br>
+			Solution: You need to change the permissions to be executable.  You can issue the command <i>chmod g+x script.py</i> in order to make it group executable.  Using "u" instead of "g" makes it executable only by the user and "a" will make it executable for all. 
+		</td></tr>
+
+<tr><td><br></td></tr>
+<tr><td>
+
+<b>Git</b>
+<A NAME="git">
+	<tr><td>        Pushing to the remote repository fails with this error: <br><br> 
+			<i> Jess@Tissiack:week1> git push origin master <br>
+			runnojc1@vpac01.phy.vanderbilt.edu's password: <br>
+			To vpac01.phy.vanderbilt.edu:/home/runnojc1/repos/ASTR8080 <br>
+			! [rejected]        master -> master (fetch first) <br>
+			error: failed to push some refs to 'runnojc1@vpac01.phy.vanderbilt.edu:/home/runnojc1/repos/ASTR8080' <br>
+			hint: Updates were rejected because the remote contains work that you do <br>
+			hint: not have locally. This is usually caused by another repository pushing <br>
+			hint: to the same ref. You may want to first integrate the remote changes <br>
+			hint: (e.g., 'git pull ...') before pushing again. <br>
+			hint: See the 'Note about fast-forwards' in 'git push --help' for details. </i> <br>
+		        <br>
+			Solution: Someone has updated the remote repository since the last time you pulled it.  You can issue <i>git fetch</i> to query the remote for the latest changes and <i>git status</i> to compare it to your local repository.  The status message will likely tell you that you are some number of commits behind, or that you are behind and have some commits to share.  Get the latest changes with <i>git pull</i>.  You will need to merge the changes (and a message may pop up in vi or another editor, but just save and quit through it) but it should be straightforward since we all work in different directories.  Now another <i>git fetch</i> and <i>git status</i> should show that you are up to date and ahead of the remote.  Now <i>git push origin master</i>.  
+		
+		</td></tr>
+
+<tr><td><br></td></tr>
+<tr><td></td></tr>
+<!--
+-->
+</table>
+
+
+
+
+
+</div>
+</div>
+</article>
+ 
+</div>
+<!-- End Main Content -->
+ 
+<!-- Sidebar -->
+<aside class="large-3 columns">
+<h5>Quick Links</h5>
+<ul class="side-nav">
+<li><a href="./astr8080.html#info">Course Info</a></li>
+<li><a href="./astr8080.html#grading">Grading</a></li>
+<li><a href="./astr8080.html#policies">Policies</a></li>
+<li><a href="./astr8080.html#schedule">Schedule</a></li>
+<li><a href="./astr8080.html#calendar">Calendar</a></li>
+<li><a href="./astr8080software.html">Software</a></li>
+</ul>
+ 
+</aside>
+ 
+<!-- End Sidebar -->
+</div>
+ 
+<!-- End Main Content and Sidebar -->
+ 
+ 
+<!-- Footer -->
+ 
+<footer class="row">
+<div class="large-12 columns">
+<hr />
+<div class="row">
+<div class="large-6 columns">
+<p>&copy; Jessie C. Runnoe</p>
+</div>
+<div class="large-6 columns">
+</div>
+</div>
+</div>
+</footer>
+</body>
+</html>
+
+

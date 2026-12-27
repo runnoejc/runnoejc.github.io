@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<!--[if IE 8]> 				 <html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+
+<head>
+	<meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>ASTR 8080/3980 Syllabus</title>
+
+  
+  <link rel="stylesheet" href="../../css/foundation.css">
+  
+
+  <script src="../../js/vendor/custom.modernizr.js"></script>
+
+  <link rel="stylesheet" href="../../assets/css/sitenav.css">
+	<link rel="icon" href="../../favicon.ico" sizes="32x32" />
+	<link rel="icon" href="../../favicon-32.png" type="image/png" sizes="32x32" />
+	<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+	<link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+</head>
+<body class="has-site-nav">
+<!-- Header and Nav -->
+<nav id="site-nav">
+	<ul>
+		<li><a href="../../index.html">Home</a></li>
+		<li><a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Runnoe%2C%20J%22&amp;sort=date%20desc%2C%20bibcode%20desc" target="_blank">Publications</a></li>
+		<li><a href="../../group.html">Group</a></li>
+		<li><a href="../../teaching.html">Teaching</a></li>
+		<li class="has-sub">
+			<span class="sub-toggle" tabindex="0">About Me</span>
+			<ul class="sub">
+				<li><a href="../../media/runnoe_cv.pdf">CV</a></li>
+				<li><a href="../../personal.html">Personal</a></li>
+				<li><a href="../../contact.html">Contact</a></li>
+			</ul>
+		</li>
+	</ul>
+</nav>
+<!-- End Header and Nav -->
+ 
+<!-- Main Page Content and Sidebar -->
+<div class="row">
+<!-- Main Content -->
+<div class="large-9 columns" role="content">
+
+<!-- Contact Info --> 
+<article>
+<h3><a href="#">ASTR&nbsp;8080/3980: Data Mining in Large Astronomical Surveys<br>Spring 2025</a></h3>
+
+<div class="row">
+<div class="large-12 columns">
+<ul style="list-style-type:none;">
+<li><b><i>Instructor:</b></i> Jessie Runnoe<br>
+<li><b><i>Room:</b></i> SC1 310<br>
+<li><i><b>Lecture:</i></b>  TR 09:30-10:45 
+<li><b><i>Office Hours:</b></i> M 14:00-15:00, W 13:00-14:00, F 10:00-11:00 (most weeks)<br>
+<li><b><i>Office:</b></i> 17th & Horton (Sony) A1116<br>
+<li><b><i>Contact:</b></i> j dot runnoe at vanderbilt dot edu<br>
+<br>
+<li style="color:Tomato;">All times are US Central.</li>
+</ul> 
+<hr/>
+</div>
+</div>
+</article>
+<!-- Course Info --> 
+<article>
+<A NAME="info"></A>
+<h3><a href="#">Course Information</a></h3>
+<div class="row">
+<div class="large-12 columns">
+
+<ul style="list-style-type:none;">
+<li><b><i> Description:</i></b> 
+This course will take a hands-on approach to astronomical surveys. We will focus primarily on optical surveys like the Sloan Digital Sky Survey and cover topics and techniques related to data manipulation and analysis. Tasks and assignments will be conducted in Python and the course is based heavily on the Git version control software. The development of coding skills and best practices are additional goals of this course.
+<br><br>
+
+<li><b><i> Format:</i></b> 
+This course will be in person for Spring 2025. We will meet on campus for both lecture and office hours. Asynchronous announcements will be made via email or Slack, so you should check your VU email and Slack regularly for updates. 
+
+<br><br>
+
+<li><b><i> Lecture Schedule:</i></b> There is a schedule of lectures and other
+information at the <a href="#schedule">bottom of this page</a>.
+It is essential for you to be able to regularly access that link. Homework problems and lecture outlines will be posted there, as
+well as useful reading and links for each lecture.<!--The lecture outlines are just that, and are not meant to completely replace a set of notes.-->
+<br><br>
+
+<li><b><i> Learning Requirements: </i></b> This course is aimed at an understanding of how to manipulate and analyze catalog-level data from large astronomical surveys. A major focus will be use of the data and software products of <a href="http://www.sdss.org/">the Sloan Digital Sky Survey</a>.
+<br><br>
+
+<li><b><i> Textbook and Required Materials:</i></b> No textbook is required for this course, as I will try to provide all of the
+necessary information through notes and internet links. A working knowledge of Python and Git</a> <i>will</i> be necessary, 
+but we will start slow to allow students to develop a sufficient working knowledge of Python and 
+Git in the first few weeks of the course.
+<br><br>
+
+<li><b><i> Python:</i></b> ASTR&nbsp;8080/3980 code should be written in Python 3. Some of the first week of
+class will be devoted to a very basic Python introduction, but if you are not proficient in Python then it will be useful to also complete
+<a href="https://www.arxiv-vanity.com/papers/1905.13189/#S5">the Python tutorial</a>.
+<br><br>
+
+<li><b><i> Git:</i></b> This class will use Git to submit classwork, homework and the final exam. The basics of Git are
+relatively simple and so no knowledge of Git should be necessary prior to the course.
+<a href="docs/gitprimer.pdf">Here</a> is a useful introduction to Git. 
+<a href="astr8080bugs.html#git">Here</a> is a list of common Git bugs that you may encounter in the class.
+<br><br>
+
+<li><b><i> Your goal in this course should not to get an 'A':</i></b> Rather, make your goal to learn something useful and 
+relevant for research science and other technical fields. If you currently can't code, or can't code well, then a noble goal is to learn to code better. If you don't know how to fit a model to data using a Bayesian approach, then that's also a very useful thing to know. Sure, graduate students need a 'B' to maintain good standing at the university. A 'B' should be easily achievable for a fully invested student in this class. Don't stress over the grade. Try to learn something that will help you as a research scientist.  
+</ul>
+<hr/>
+</div>
+</div>
+</article>
+
+<!-- Grading --> 
+<article>
+<A NAME="grading"></A>
+<h3><a href="#">Specific Course Requirements & Grading</a></h3>
+<div class="row">
+<div class="large-12 columns">
+
+Your course grade will be based on the following work: <br><br>
+
+<ul style="list-style-type:none;">
+<li><b><i> Participation:</b></i> Each of the lectures (outlined in the <a href="#schedule"> schedule</a>)
+will be in the style of a workshop with a number of tasks for you to complete. At the end of each set of lecture notes there will be ~2-3 tasks outlined in red. If you make a reasonable attempt at those tasks by the end of the week (5pm Friday) in which the lecture occurs, you
+will receive 10 points per task. So, typically 50 points per week (starting in Week 2) and about 650 points 
+through the entire semester. Once you have obtained 500 points, you've achieved the maximum possible score for participation.
+<br><br>
+
+<li><b><i> Homeworks:</b></i> I will set six homeworks (as outlined in the <a href="#schedule"> schedule</a>).
+These will be posted <a href="#schedule">online</a> and the answers are due two weeks later. Answers will usually be in the form of code written by students and uploaded to a central repository using Git. 
+The code written by all students will become accessible, on submission to the Git repository, for all other students in the class. Note, though, that the UNIX "diff" command, 
+and logging in Git, should make it obvious to me if 
+students have copied your homework submissions. In fact, frequently uploading your code to the Git repository <i>as you write and develop it</i> 
+will make it far harder for your work to be copied than uploading it in a single submission.<br><br>
+The first (zeroth) homework (HW0) is not graded. HW0 will consist of learning to upload some reasonably simple code to Git, and will focus on the
+importance of structuring code and commenting code so that it can be understood by multiple users of an Git repository. HW0 should be considered
+to be a "trial run" that you can use to make sure you understand how to structure and comment code to obtain credit for subsequent, assessed
+homeworks. 
+<br><br>
+
+There are two different sets of homeworks: 
+<br><br>
+The first four homeworks are "structural" homeworks. These are to help you to learn how to better write
+code. They are worth 50 points each and will be scored in the following manner. There are 5 critical categories:<br><br>
+<ul>
+<li><i>Well-commented code</i> - use of many informative comments to make the code more understandable</li>
+<li><i>Well-structured code</i> - use of sub-procedures, sub-functions, log messages, etc. to make the code more understandable</li>
+<li><i>Optimal (compact) code</i> - use of as few lines of code (neglecting comments) as possible. Calls to existing code from earlier homeworks is encouraged</li>
+<li><i>Fast (quick) code</i> - does the code run in as few seconds as possible? Is it timed?</li>
+<li><i>Accurate and Precise code</i> - does the code give results that are close to the correct answer (both when the correct answer is a number and when it is a plot)?</li>
+</ul>
+
+<br>
+
+Any adequate homework submission will gain a student 50/50 points. Points will be removed for e.g., missing work or code that does not execute the assigned task, 
+with a maximum of 10 points potentially removed in each of the above categories. So, if I feel that you made no effort to comment
+your code and it was far longer than it needed to be and took forever to run, I might remove 8 points for commenting, 6 points
+for structure and 6 points for speed, resulting in a homework score of 30/50.
+<br><br>
+
+The final two homeworks are "benchmark" homeworks. Each homework will include a set of benchmarks whereby you can gain points 
+(again towards a total of 50). So, for example, one homework will require you to classify objects from an imaging survey and you
+can score 5 points for each object correctly classified (up to a maximum of 50).
+<br><br>
+
+<li><b><i> Final Take-Home Exam:</b></i> After the last session of the class I will assign a take-home exam that includes a
+series of coding tasks that assess the course material. Overall, this will be worth 200 points. It will be due on Thursday, April 24th at
+2:00PM.
+<br><br>
+
+<li><b><i> Course Grade Components:</b></i> Your grade will be computed as follows: 
+<table COLS=2 WIDTH="100%" NOSAVE >
+<tr VALIGN=TOP NOSAVE>
+<th> Components: </th>
+<th> Letter Grades: </th>
+</tr>
+<tr>
+<td>~24 x 25pts in-class tasks (<b>500 pts maximum</b>)</td>
+<td><b>A</b> more than 899 points
+<br></td>
+</tr>
+<tr>
+<td>6 x 50pts homeworks every two weeks (<b>300 pts</b>)</td>
+<td><b>B</b> 800-899 points
+</td>
+</tr>
+<tr>
+<td>Take home final (<b>200 pts</b>)</td>
+<td><b>C</b> 700-799 points</td>
+</tr>
+<tr>
+<td></td>
+<td><b>D</b> 600-699 points</td>
+</tr>
+<tr>
+<td>Total: <b>1000 points</b></td>
+<td><b>F</b> fewer than 600 points</td>
+</tr>
+</table>
+Average numerical grades will be rounded to the nearest whole number (that is, 799.5 is 800 and a B, 799.4 is 799 and a B).
+
+I may relax the grade boundaries but only in your favor (i.e., it might be possible that the A grade boundary ends up being 880 instead of 900...)
+<br><br>
+
+<A NAME="LateSubmissions"></A>
+<li><b><i> Late Submissions:</b></i> You will have the opportunity to earn credit for participation tasks and the final exam that are submitted on time. Late submissions for homeworks are eligible for the following credit: up to 1 day late 37.5 points, 2 days late 25 points, 3 days late 12.5 points, more than 3 days late is not eligible for credit. Late submissions with no penalty are possible with special arrangements made well in advance of the due date. 
+<br><br>
+
+</ul>
+<hr/>
+</div>
+</div>
+</article>
+
+<!-- Class Policies --> 
+<article>
+<A NAME="policies"></A>
+<h3><a href="#">Class Policies</a></h3>
+<div class="row">
+<div class="large-12 columns">
+
+<ul style="list-style-type:none;">
+<li> <b><i> General:</b></i> This course will follow all policies outlined by the <a href="https://studenthandbook.vanderbilt.edu/community-standards">Honor System.</a>
+<br><br>
+
+<li> <b><i> There Will be No Extra Credit: </b></i> I will not be offering extra credit. This syllabus sets up the rules of the game for ASTR&nbsp;8080/3980. Read it, and carefully note how you will be assessed. I will not be changing the rules halfway through the course by offering extra credit. It would be unfair to the majority of the class who 
+expect to be assessed as detailed in this syllabus if I offer an individual student extra credit after the course has started.
+<br><br>
+
+<li> <b><i> Absences:  </b></i>The opportunity to make-up missed work will be offered if the student 
+has a genuine university conflict. Advance notice and documentation are required for approved school events (e.g., on an athletic 
+team), religious observances, and other planned absences; the Dean's office must also be contacted 
+in the case of unforeseen circumstances (e.g., death in the family) and an Official Absence requested. If you are ill (including COVID) and you need to miss a
+couple of lectures, it is perfectly acceptable to stay home. Missing a few lectures should not adversely affect your grade,
+particularly if you attend office hours to go over the missed material. <br><br>
+
+<li> <b><i> Personal Accommodations:  </b></i>To ensure that I can help support you from the beginning, if you have a 
+physical, learning, or psychological issue or disability and require accommodations, please let me know as 
+soon as possible. You must register with, and provide documentation of your disability to <a href="https://www.vanderbilt.edu/student-access/">Student Access Services</a>.
+<br><br>
+
+<li> <b><i> (In case of) Zoom: </b></i>Our class meetings and office hours will be conducted in person, but in the post-COVID world there is always a chance we will meet over to Zoom. In that event, the following considerations will be relevant.<br><br>
+	
+It can be difficult to decide whether to enable the camera during Zoom sessions; this has been a topic of much discussion among educators. Two prominent considerations are that individuals may understandably prefer to preserve their privacy by keeping the camera off, while on the other hand class meetings are much more engaging for everyone if cameras are turned on.<br><br>
+
+This spring, I strongly encourage you to keep your camera on unless you have strong reasons not to. I will not ask you what your reasons are, and I understand that they may change on a day to day basis (e.g., because your internet is laggy one day). If your camera is turned off, please be cognizant of your attention to keep your focus on the class meeting. 
+
+<br><br>
+
+<li> <b><i> Academic Integrity:  </b></i>
+Discussing course material with your classmates is in general a good idea, but each student is expected to do his or her own work. 
+Any instance of academic dishonesty (including plagiarism) will be dealt with according to university regulations. It is your responsibility to avoid 
+complaints or appearances of impropriety. I encourage you to freely discuss any or 
+all content of the course with your peers.....but, please, do your own work.<br><br>
+Vanderbilt University is built upon a strong foundation of integrity, respect and trust. All members of the 
+university community have a responsibility to be honest and the right to expect honesty from others. Any form of academic 
+dishonesty is unacceptable to our community and will not be tolerated. Students should report any suspected violation of
+proper academic behavior to me. I will report suspected violations of standards of academic honesty to my Department Head, and/or the Dean. Complete 
+regulations regarding academic dishonesty are <a href="https://www.vanderbilt.edu/studentaccountability/">here</a>.
+
+<br><br>
+
+<li> <b><i> Generative Artificial Intelligence:  </b></i>
+Artificial intelligence (AI) language models, such as ChatGPT, have become readily available. However, they are not a replacement for your own thinking and comprehension. You will not master the concepts and skills in this course by relying on tools like ChatGPT to give you the answers.<br><br> 
+
+The use of ChatGPT or other AI chatbots to give complete answers for any assignments in this course is prohibited. However, you may treat it like an expert colleague to help resolve misunderstandings, provide additional examples or explanations, or other things that supplement the learning process. In these cases, you must provide an appropriate citation for the tools that you have used. For code snippets and debugging, this means that any code that originated with generative AI should be marked in the comments. If your submission relies heavily on genertive AI, your README should have a section that describes this usage, including the prompts that you wrote as well as the testing you did to ensure that the outcome was functional. If you have any doubt as to whether you are using an online learning support platform appropriately in this course, I encourage you to discuss your situation with me.<br><br>
+
+As a final word of caution, remember that these tools can be wrong (and often in subtle ways)! Engage with the feedback that they give you so that you weight it appropriately.<br>
+
+</ul>
+<hr/>
+</div>
+</div>
+</article>
+
+<!-- Lecture Schedule --> 
+<article>
+<A NAME="schedule"></A>
+<h3><a href="#">Lecture Schedule</a></h3>
+<div class="row">
+<div class="large-12 columns">
+
+<p>There is a tentative lecture schedule below. The [links] are to documents that should be read prior to each lecture.
+This information may not make sense at first, but as we discuss it in the lecture it will hopefully become clearer. The [pdf] next to each lecture name link to the lecture notes in PDF format.</p>
+
+<p>Links to homeworks are posted in the "Homeworks" column. Homeworks are issued before the lecture they are posted beside and are due by uploading code to the Git repository two weeks later, before class at <i><b>Tuesday at 09:30AM</i></b>. Git is a public collaboration tool...all students' code (but <i>not the grade that it achieved</i>) will always be available to all other students in the class Git repository. If you are worried about other students copying your homework (and other) submissions, note that a simple "diff" in UNIX, and/or logging via "git diff", will make it obvious to me if another student has directly copied your submission.  In fact, <i>frequently</i> uploading your code to the Git repository <i>as you write and develop it</i> will make it far harder for your work to be copied than uploading it in a single submission.</p>
+
+<p>My hope is that you will learn collaboratively from each other's approaches. <b><i>Science is a collaborative endeavor: This statement is fair warning that your work will be freely available to all other students in the class. Sharing knowledge and expertise in this way is intended in the spirit of scientific collaboration among your classmates.</b></i></p>
+<hr/>
+</div>
+</div>
+</article>
+
+<!-- Calendar --> 
+<article>
+<A NAME="calendar"></A>
+<h3><a href="#">Calendar</a></h3>
+<div class="row">
+<div class="large-12 columns">
+
+<table COLS=5 WIDTH="100%" NOSAVE >
+
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE>
+<th>Date</th>
+<th>Topic</th>
+<th></th>
+<th>Reading</th>
+<th>Homeworks</th>
+</tr>
+
+<!-- WEEK 1 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 1</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><i><u>January</u></i></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 7</td><td colspan="4">NO LECTURE</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 9</td><td>Computing, Structures in Python</td><td><a href="handouts/808001.pdf">[pdf]</a></td><td><a href="astr8080links.html#week1">[links]</td><td><a href="homeworks/HW0.pdf">HW0 Available</a></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 2 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 2</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 14</td><td>Survey Observations</td><td><a href="handouts/808002.pdf">[pdf]</a></td><td><a href="astr8080links.html#week2">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 16</td><td>Coordinate Transforms</td><td><a href="handouts/808003.pdf">[pdf]</a></td><td><a href="astr8080links.html#week2">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 3 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 3</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 21</td><td>Git</td><td><a href="handouts/808004.pdf">[pdf]</a></td><td><a href="astr8080links.html#week3">[links]</a></td><td>HW0 due at 9:30AM, <a href="homeworks/HW1.pdf">HW1 Available</a></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 23</td><td>Dust Maps</td><td><a href="handouts/808005.pdf">[pdf]</a></td><td><a href="astr8080links.html#week3">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 4 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 4</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 28</td><td>Map Projections</td><td><a href="handouts/808006.pdf">[pdf]</a></td><td><a href="astr8080links.html#week4">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 30</td><td>Distances on the Sphere</td><td><a href="handouts/808007.pdf">[pdf]</a></td><td><a href="astr8080links.html#week4">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 5 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 5</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><i><u>February</u></i></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 4</td><td>Areas on the Sphere and HEALPix</td><td><a href="handouts/808008.pdf">[pdf]</a></td><td><a href="astr8080links.html#week5">[links]</a></td><td>HW1 due at 9:30AM, <a href="homeworks/HW2.pdf">HW2 Available</a></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 6</td><td>Spherical Caps</td><td><a href="handouts/808009.pdf">[pdf]</a></td><td><a href="astr8080links.html#week5">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 6 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 6</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 11</td><td>Mangle</td><td><a href="handouts/808010.pdf">[pdf]</a></td><td><a href="astr8080links.html#week6">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 13</td><td>General Masking</td><td><a href="handouts/808011.pdf">[pdf]</a></td><td><a href="astr8080links.html#week6">[links]</td></a><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 7 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 7</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 18</td><td>SQL Queries</td><td><a href="handouts/808012.pdf">[pdf]</a></td><td><a href="astr8080links.html#week7">[links]</a></td><td>HW2 due at 9:30AM, <a href="homeworks/HW3.pdf">HW3 Available</a></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 20</td><td>Cross-matching Surveys</td><td><a href="handouts/808013.pdf">[pdf]</a></td><td><a href="astr8080links.html#week7">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 8 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 8</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 25</td><td>Sweeps Workshop</td><td><a href="handouts/808014.pdf">[pdf]</a></td><td><a href="astr8080links.html#week8">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 27</td><td>Magnitude Systems</td><td><a href="handouts/808015.pdf">[pdf]</a></td><td><a href="astr8080links.html#week8">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 9 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 9</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><i><u>March</u></i></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 4</td><td>Forced Photometry</td><td><a href="handouts/808016.pdf">[pdf]</a></td><td><a href="astr8080links.html#week9">[links]</a></td><td>HW3 due at 9:30AM, <a href="homeworks/HW4.pdf">HW4 Available</a></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 6</td><td>Classification in Imaging</td><td><a href="handouts/808017.pdf">[pdf]</a></td><td><a href="astr8080links.html#week9">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 10 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 10</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 11</td><td colspan="4">NO LECTURE - SPRING BREAK</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 13</td><td colspan="4">NO LECTURE - SPRING BREAK</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 11 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 11</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 18</td><td>Flagging Bad Data</td><td><a href="handouts/808018.pdf">[pdf]</a></td><td><a href="astr8080links.html#week11">[links]</a></td><td>HW4 due at 9:30AM, <a href="homeworks/HW5.pdf">HW5 Available</a></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 20</td><td>Photometric Redshifts</td><td><a href="handouts/808019.pdf">[pdf]</a></td><td><a href="astr8080links.html#week11">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 12 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 12</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 25</td><td>Time Domain Surveys: Variability</td><td><a href="handouts/808020.pdf">[pdf]</a></td><td><a href="astr8080links.html#week12">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 27</td><td>Time Domain Surveys: Proper Motion</td><td><a href="handouts/808021.pdf">[pdf]</a></td><td><a href="astr8080links.html#week12">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 13 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 13</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><i><u>April</u></i></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 1</td><td>HW5 workshop</td><td><a href="handouts/808022.pdf">[pdf]</a></td><td><a href="astr8080links.html#week13">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 3</td><td>HW5 workshop</td><td><a href="handouts/808023.pdf">[pdf]</a></td><td><a href="astr8080links.html#week13">[links]</a></td><td>HW5 due at 9:30AM, <a href="homeworks/HW6.pdf">HW6 Available</a></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 14 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 14</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><i><u>April</u></i></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 8</td><td>Fitting a line: &chi;<sup>2</sup></td><td><a href="handouts/808024.pdf">[pdf]</a></td><td><a href="astr8080links.html#week14">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 10</td><td>Fitting a line: &chi;<sup>2</sup> with correlated data</td><td><a href="handouts/808025.pdf">[pdf]</a></td><td><a href="astr8080links.html#week14">[links]</a></td><td><a href="homeworks/HW5R.pdf">HW5R Available</a></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<!-- WEEK 15 -->
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 15</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 15</td><td>MCMC from scratch</td><td><a href="handouts/808026.pdf">[pdf]</a></td><td><a href="astr8080links.html#week15">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 17</td><td>MCMC continued</td><td><a href="handouts/808027.pdf">[pdf]</a></td><td><a href="astr8080links.html#week15">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>F 18</td><td colspan="4">HW5R and HW6 due at 9:30AM</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td></td><td colspan="4"><a href="homeworks/Final.pdf">Final Available</a>, due Tues April 29 9:30AM</td></tr>
+<!-- 
+
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 13</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><i><u>April</u></i></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 1</td><td>MCMC from scratch</td><td><a href="handouts/808021.pdf">[pdf]</a></td><td><a href="astr8080links.html#week13">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 3</td><td>MCMC with emce</td><td><a href="handouts/808025a.pdf">[pdf]</a></td><td><a href="astr8080links.html#week13">[links]</a></td><td>HW5 due at 9:30AM, <a href="homeworks/HW6.pdf">HW6 Available</a></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 14</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 3</td><td>Spectroscopy: downloading data</td><td><a href="handouts/808023.pdf">[pdf]</a></td><td><a href="astr8080links.html#week15">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 8</td><td>Spectroscopy: science ready spectra</td><td><a href="handouts/808024.pdf">[pdf]</a></td><td><a href="astr8080links.html#week15">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 10</td><td>TBD</td><td><a href="handouts/808022.pdf">[pdf]</a></td><td><a href="astr8080links.html#week13">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+-->
+
+<!-- WEEK 15 -->
+<!-- 
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 15</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 15</td><td>TBD</td><td><a href="handouts/808025a.pdf">[pdf]</a></td><td><a href="astr8080links.html#week15">[links]</a></td><td>HW6 due at 9:30AM</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 17</td><td>TBD</td><td><a href="handouts/808023.pdf">[pdf]</a></td><td><a href="astr8080links.html#week15">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+-->
+<!-- <tr VALIGN=TOP ALIGN=LEFT NOSAVE><td></td><td><a href="homeworks/Final.pdf">Final Available</a>, due May 2 3PM</td></tr>--> 
+
+
+<!---->
+<!-- Comment out upcoming weeks     -->
+<!-- ############################## -->
+<!--
+
+
+
+
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 14</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><i><u>April</u></i></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 2</td><td>Fitting a line: &chi;<sup>2</sup> with correlated data</sup></td><td><a href="handouts/808023.pdf">[pdf]</a></td><td><a href="astr8080links.html#week14">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 4</td><td>MCMC from scratch</td><td><a href="handouts/808024a.pdf">[pdf]</a></td><td><a href="astr8080links.html#week14">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 15</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 9</td><td>MCMC with emcee</td><td><a href="handouts/808025a.pdf">[pdf]</a></td><td><a href="astr8080links.html#week15">[links]</a></td><td>HW6 due at 11:00AM</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 11</td><td>Spectroscopy: downloading data</td><td><a href="handouts/808024b.pdf">[pdf]</a></td><td><a href="astr8080links.html#week15">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 16</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 16</td><td>Spectroscopy: downloading data</td><td><a href="handouts/808024b.pdf">[pdf]</a></td><td><a href="astr8080links.html#week16">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 18</td><td>Spectroscopy: science ready spectra</td><td><a href="handouts/808026.pdf">[pdf]</a></td><td><a href="astr8080links.html#week16">[links]</a></td><td></td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 17</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 23</td><td colspan="4">NO LECTURE - Reading Day</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 25</td><td colspan="4">NO LECTURE - Final Exams</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>WEEK 18</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>T 30</td><td colspan="4">NO LECTURE - Final Exams</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td>R 2</td><td colspan="3">NO LECTURE - Final Exams</td><td>Final Exam Due 3:00PM</td></tr>
+<tr VALIGN=TOP ALIGN=LEFT NOSAVE><td><br></td></tr>
+-->
+<!---->
+<!-- ############################## -->
+<!-- Commented out block above      -->
+
+</table>
+<br>
+</div>
+</div>
+</article>
+
+</div>
+<!-- End Main Content -->
+ 
+<!-- Sidebar -->
+<aside class="large-3 columns">
+<h5>Quick Links</h5>
+<ul class="side-nav">
+<li><a href="#info">Course Info</a></li>
+<li><a href="#grading">Grading</a></li>
+<li><a href="#policies">Policies</a></li>
+<li><a href="#schedule">Schedule</a></li>
+<li><a href="#calendar">Calendar</a></li>
+<li><a href="./astr8080software.html">Software</a></li>
+</ul>
+ 
+<div class="panel">
+<h5>Announcements</h5>
+<p>Welcome!</br></br>HW6 due 9:30am Apr 18</br></br>Final due 9:30am Apr 29</p>
+</div>
+ 
+</aside>
+ 
+<!-- End Sidebar -->
+</div>
+ 
+<!-- End Main Content and Sidebar -->
+ 
+ 
+<!-- Footer -->
+ 
+<footer class="row">
+<div class="large-12 columns">
+<hr />
+<div class="row">
+<div class="large-3 columns">
+<p>&copy; Jessie Runnoe</p>
+</div>
+<div class="large-9 columns">
+</div>
+</divG
+</div>
+</footer>
+</body>
+</html>
+
